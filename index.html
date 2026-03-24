@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Roommate Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🏠 Roommate Finder</h1>
+
+    <div class="form">
+        <input type="text" id="name" placeholder="Name">
+
+        <input type="text" id="location" placeholder="Location">
+
+        <input type="number" id="budget" placeholder="Budget">
+
+        <select id="sharing">
+    <option value="">Sharing</option>
+    <option value="1">Single</option>
+    <option value="2">Double</option>
+        <option value="3">triple</option>
+    <option value="4">four</option>
+    
+
+  </select>
+
+        <select id="food">
+    <option value="">Food</option>
+    <option value="veg">Veg</option>
+    <option value="nonveg">Non-Veg</option>
+     <option value="both">Both</option>
+  </select>
+
+        <button onclick="addUser()">Add User</button>
+    </div>
+
+    <h2>Users</h2>
+    <div id="users" class="users"></div>
+
+    <button class="match-btn" onclick="findMatch()">Find Best Match</button>
+
+    <h2 id="result"></h2>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
